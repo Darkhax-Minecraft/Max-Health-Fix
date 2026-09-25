@@ -4,13 +4,12 @@ issueTrackerURL = "https://github.com/Darkhax-Minecraft/Max-Health-Fix/issues"
 
 [[mods]]
 modId = "maxhealthfix"
-version = "26.2.0.0"
+version = "26.3.0.0"
 displayName = "MaxHealthFix"
-updateJSONURL = "https://updates.blamejared.com/get?n=maxhealthfix&gv=26.2&ml=neoforge"
+updateJSONURL = "https://updates.blamejared.com/get?n=maxhealthfix&gv=26.3&ml=neoforge"
 displayURL = "https://www.curseforge.com/minecraft/mc-mods/max-health-fix"
-logoFile = "logo_maxhealthfix.png"
-logoBlur = false
-credits = "This project is made possible with Patreon support from players like you. Thank you! lothrazar, techsquirrel, Keyana , Darkosto, Tobias Ward, noobanidus"
+iconFile = "logo_maxhealthfix.png"
+credits = "This project is made possible with Patreon support from players like you. Thank you! lothrazar, techsquirrel, Tobias Ward, noobanidus"
 authors = "Darkhax"
 description = "Fixes the infamous MC-17876 bug. This bug would cause players with above 20 health to be reset when the restart the game."
 
@@ -23,14 +22,14 @@ config = "maxhealthfix.neoforge.mixins.json"
 [[dependencies.maxhealthfix]]
 modId = "minecraft"
 type = "required"
-versionRange = "26.2"
+versionRange = "26.3"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.maxhealthfix]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.2.0.1-beta,)"
+versionRange = "[26.3.0.16-beta,)"
 ordering = "NONE"
 side = "BOTH"
 
